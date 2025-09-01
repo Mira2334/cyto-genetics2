@@ -1,183 +1,91 @@
+
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Цитологические основы генетических законов</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-    }
-    header {
-      background: url('https://picsum.photos/seed/genetics/1600/400') no-repeat center center/cover;
-      color: white;
-      text-align: center;
-      padding: 80px 20px;
-    }
-    header h1 {
-      font-size: 2.5em;
-      margin: 0;
-    }
-    nav {
-      background: #333;
-      color: white;
-      display: flex;
-      justify-content: center;
-      padding: 10px;
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-    }
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin: 0 15px;
-    }
-    nav a:hover {
-      text-decoration: underline;
-    }
-    section {
-      padding: 40px 20px;
-      max-width: 900px;
-      margin: auto;
-    }
-    section:nth-child(even) {
-      background: #f9f9f9;
-    }
-    h2 {
-      color: #333;
-    }
-    .task, .exercise {
-      background: #fff;
-      border: 1px solid #ddd;
-      border-radius: 8px;
-      padding: 20px;
-      margin: 20px 0;
-    }
-    footer {
-      background: #333;
-      color: white;
-      text-align: center;
-      padding: 20px;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Цитология и Генетика</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: white;
+            text-align: center;
+        }
+        nav {
+            background-color: #4CAF50;
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        section {
+            min-height: 100vh;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+        }
+        #theory {
+            background-image: url('theory_image.jpg');
+        }
+        #tasks {
+            background-image: url('tasks_image.jpg');
+        }
+        #test {
+            background-image: url('test_image.jpg');
+        }
+        #homework {
+            background: linear-gradient(to right, #56ccf2, #2f80ed);
+        }
+        h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        p {
+            font-size: 20px;
+            max-width: 700px;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 15px;
+            border-radius: 10px;
+        }
+    </style>
 </head>
 <body>
-  <header>
-    <h1>Цитологические основы генетических законов</h1>
-    <p>Моногибридное и многогибридное скрещивание</p>
-  </header>
+    <nav>
+        <a href="#theory">Теория</a>
+        <a href="#tasks">Задания</a>
+        <a href="#test">Тест</a>
+        <a href="#homework">Домашнее задание</a>
+    </nav>
 
-  <nav>
-    <a href="#theory">Теория</a>
-    <a href="#tasks">Задания</a>
-    <a href="#problems">Задачи</a>
-    <a href="#homework">Домашнее задание</a>
-  </nav>
+    <section id="theory">
+        <h1>Теория</h1>
+        <p>Здесь представлена основная теория по цитологии и генетике.</p>
+    </section>
 
-  <section id="theory">
-    <h2>Теория</h2>
-    <p><b>Генетические закономерности наследования</b> связаны с поведением хромосом в клетке. Хромосомы являются материальными носителями генов, поэтому процессы митоза и мейоза объясняют, как признаки передаются от родителей к потомству.</p>
+    <section id="tasks">
+        <h1>Задания</h1>
+        <p>Выполни интерактивные задания для закрепления материала.</p>
+    </section>
 
-    <h3>1. Хромосомная теория наследственности</h3>
-    <ul>
-      <li>Гены расположены в хромосомах в определённой последовательности;</li>
-      <li>Каждая хромосома содержит множество генов;</li>
-      <li>Хромосомы и гены ведут себя одинаково при делении клеток.</li>
-    </ul>
+    <section id="test">
+        <h1>Тест</h1>
+        <p>Пройди тест и проверь свои знания.</p>
+    </section>
 
-    <h3>2. Мейоз как основа наследственности</h3>
-    <ul>
-      <li>При мейозе происходит редукция числа хромосом вдвое → образуются гаметы (сперматозоиды и яйцеклетки);</li>
-      <li>В анафазе I расходятся гомологичные хромосомы, а в анафазе II — сестринские хроматиды;</li>
-      <li>Это обеспечивает независимое расхождение хромосом и независимое наследование признаков.</li>
-    </ul>
-
-    <h3>3. Кроссинговер</h3>
-    <p>Обмен участками между гомологичными хромосомами повышает генетическое разнообразие и влияет на комбинации признаков.</p>
-
-    <h3>Многогибридное скрещивание</h3>
-    <p>Это скрещивание организмов, которые отличаются по трём и более признакам. Если по двум — это дигибридное, по трём — тригибридное и т.д.</p>
-    <ul>
-      <li>При многогибридном скрещивании гены каждого признака распределяются независимо (если они находятся в разных хромосомах).</li>
-      <li>Число типов гамет определяется по формуле: <b>2^n</b>, где n — число гетерозиготных пар.</li>
-      <li>Пример: при генотипе АаВвСс число типов гамет = 2³ = 8.</li>
-    </ul>
-  </section>
-
-  <section id="tasks">
-    <h2>Задания</h2>
-    <div class="task">
-      <p>Прочитайте утверждения, определите, какие из них верные, а какие неверные:</p>
-      <ol>
-        <li>Хромосомы являются носителями наследственной информации.</li>
-        <li>При мейозе каждая пара гомологичных хромосом расходится в разные гаметы.</li>
-        <li>Моногибридное скрещивание — это скрещивание организмов, отличающихся по трём признакам.</li>
-        <li>При моногибридном скрещивании изучается наследование одного признака.</li>
-        <li>При мейозе число хромосом увеличивается в два раза.</li>
-        <li>Гены, отвечающие за один признак, могут находиться в разных состояниях (аллелях).</li>
-        <li>При оплодотворении зигота получает по одному набору хромосом от каждого родителя.</li>
-        <li>В процессе мейоза возможен кроссинговер.</li>
-        <li>Гомозиготный организм имеет два одинаковых аллеля одного гена.</li>
-        <li>Результаты моногибридного скрещивания можно предсказать с помощью решётки Пеннета.</li>
-      </ol>
-    </div>
-
-    <div class="task">
-      <p>Соотнеси понятие и определение:</p>
-      <ul>
-        <li>1. Аллель</li>
-        <li>2. Генотип</li>
-        <li>3. Фенотип</li>
-        <li>4. Гомозигота</li>
-        <li>5. Гетерозигота</li>
-      </ul>
-      <p><b>А)</b> Совокупность всех признаков организма<br>
-         <b>Б)</b> Два одинаковых аллеля одного гена<br>
-         <b>В)</b> Разные состояния одного гена<br>
-         <b>Г)</b> Совокупность всех генов организма<br>
-         <b>Д)</b> Два разных аллеля одного гена</p>
-    </div>
-  </section>
-
-  <section id="problems">
-    <h2>Задачи</h2>
-    <div class="exercise">
-      <p>У морских свинок чёрный цвет шерсти (А) доминирует над белым (а). Скрестили гомозиготную чёрную (АА) с белой (аа).</p>
-      <p><b>Вопросы:</b></p>
-      <ol>
-        <li>Какой генотип и фенотип у первого поколения (F₁)?</li>
-        <li>Если F₁ скрестить между собой, какое будет расщепление по генотипу и фенотипу во втором поколении (F₂)?</li>
-      </ol>
-    </div>
-
-    <div class="exercise">
-      <p>У гороха жёлтые семена (А) доминируют над зелёными (а). Скрестили два растения Аа × Аа.</p>
-      <p><b>Вопросы:</b></p>
-      <ol>
-        <li>Какие возможные генотипы у потомства?</li>
-        <li>Каково соотношение по генотипу?</li>
-        <li>Каково соотношение по фенотипу?</li>
-      </ol>
-    </div>
-  </section>
-
-  <section id="homework">
-    <h2>Домашнее задание</h2>
-    <div class="task">
-      <ol>
-        <li>Составь схему моногибридного скрещивания для любого растения или животного. Укажи генотипы родителей, гамет, результаты F₁ и F₂.</li>
-        <li>Напиши небольшой вывод (5–6 предложений):<br>
-            • что показывает моногибридное скрещивание;<br>
-            • какие закономерности можно наблюдать в расщеплении признаков.</li>
-      </ol>
-    </div>
-  </section>
-
-  <footer>
-    <p>&copy; 2025 Цитологические основы генетики</p>
-  </footer>
+    <section id="homework">
+        <h1>Домашнее задание</h1>
+        <p>Здесь будут размещены домашние задания для учеников.</p>
+    </section>
 </body>
 </html>
